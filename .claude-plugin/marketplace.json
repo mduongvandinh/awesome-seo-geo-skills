@@ -1,0 +1,18 @@
+{
+  "name": "awesome-seo-geo-skills",
+  "owner": {
+    "name": "mduongvandinh",
+    "url": "https://github.com/mduongvandinh"
+  },
+  "metadata": {
+    "description": "Unified SEO, GEO/AEO, Agentic Web, Content & Research agent skills synthesized from 11 leading open-source repositories.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "awesome-seo-geo-skills",
+      "source": "./",
+      "description": "22 deduplicated super-skills covering SEO, GEO/AEO, AI citations, Agentic Browsing, CORE-EEAT, Humanizer, Local/Ecom SEO, Social VoC & MCP live data."
+    }
+  ]
+}

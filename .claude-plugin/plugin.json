@@ -1,0 +1,24 @@
+{
+  "name": "awesome-seo-geo-skills",
+  "version": "1.0.0",
+  "description": "Unified cross-agent SEO, GEO/AEO, Agentic Web, Content, Humanizer & Research skill hub synthesized from 11 open-source repositories.",
+  "author": {
+    "name": "mduongvandinh",
+    "url": "https://github.com/mduongvandinh"
+  },
+  "homepage": "https://github.com/mduongvandinh/awesome-seo-geo-skills",
+  "repository": "https://github.com/mduongvandinh/awesome-seo-geo-skills",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "geo",
+    "aeo",
+    "ai-search",
+    "agentic-web",
+    "humanizer",
+    "llms-txt",
+    "schema",
+    "local-seo",
+    "programmatic-seo"
+  ]
+}

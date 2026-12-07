@@ -1,0 +1,22 @@
+name: Validate Skills & Registry
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Validate super-skills, registry & plugin manifests
+        run: npm run validate
+      - name: Smoke-test installer (dry-run)
+        run: node scripts/install.mjs --agent all --profile all --dry-run
+      - name: Smoke-test upstream catalog listing
+        run: node scripts/sync-upstream.mjs list --query geo

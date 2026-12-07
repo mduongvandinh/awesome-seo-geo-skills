@@ -1,0 +1,35 @@
+{
+  "name": "awesome-seo-geo-skills",
+  "version": "1.0.0",
+  "description": "Unified cross-agent SEO, GEO/AEO, Agentic Web, Content & Research skill hub synthesized from 11 open-source repositories for Claude Code, OpenAI Codex, Gemini CLI, Cursor & Antigravity.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mduongvandinh/awesome-seo-geo-skills.git"
+  },
+  "keywords": [
+    "seo",
+    "geo",
+    "aeo",
+    "ai-search",
+    "agent-skills",
+    "claude-code",
+    "codex",
+    "gemini-cli",
+    "cursor",
+    "antigravity",
+    "llms-txt",
+    "humanizer",
+    "schema-org"
+  ],
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "install-skills": "node scripts/install.mjs",
+    "sync:status": "node scripts/sync-upstream.mjs status",
+    "sync:list": "node scripts/sync-upstream.mjs list"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

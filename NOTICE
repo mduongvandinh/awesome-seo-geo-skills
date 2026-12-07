@@ -1,0 +1,33 @@
+awesome-seo-geo-skills
+Copyright 2026 mduongvandinh
+
+This repository includes original cross-agent synthesis, tooling, and
+documentation licensed under the MIT License, and incorporates conceptual
+frameworks and audit methodologies adapted from Apache-2.0 and MIT open-source
+repositories.
+
+Apache-2.0 Attribution:
+- aaron-he-zhu/aaron-marketing-skills
+  https://github.com/aaron-he-zhu/aaron-marketing-skills
+  Licensed under the Apache License, Version 2.0 (the "License");
+  you may not use those portions except in compliance with the License.
+  You may obtain a copy of the License at:
+      http://www.apache.org/licenses/LICENSE-2.0
+  Adaptations in this repository: CORE-EEAT content auditing concepts, CITE
+  domain credibility concepts, Impact x Confidence keyword prioritization, and
+  structured skill handoff patterns (marked with `license: MIT AND Apache-2.0`
+  in the relevant SKILL.md frontmatter).
+
+MIT Licensed Upstream Sources:
+- AgriciDaniel/claude-seo (https://github.com/AgriciDaniel/claude-seo)
+- zubair-trabzada/geo-seo-claude (https://github.com/zubair-trabzada/geo-seo-claude)
+- Auriti-Labs/geo-optimizer-skill (https://github.com/Auriti-Labs/geo-optimizer-skill)
+- coreyhaines31/marketingskills (https://github.com/coreyhaines31/marketingskills)
+- blader/humanizer (https://github.com/blader/humanizer)
+- boringmarketer/boring-marketing-skills (https://github.com/boringmarketer/boring-marketing-skills)
+- Ryze-AI-Adgent/open-seo-mcp-claude-skills (https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills)
+- ericosiu/ai-marketing-skills (https://github.com/ericosiu/ai-marketing-skills)
+- ScrapeCreators/social-media-research-skills (https://github.com/ScrapeCreators/social-media-research-skills)
+- zubair-trabzada/ai-marketing-claude (https://github.com/zubair-trabzada/ai-marketing-claude)
+
+See ATTRIBUTIONS.md for the complete skill-to-source mapping.

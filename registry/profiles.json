@@ -1,0 +1,89 @@
+{
+  "schemaVersion": "1.0.0",
+  "profiles": {
+    "all": {
+      "description": "Complete SEO + GEO + Agentic Web + Content + Research suite (all 22 super-skills)",
+      "skills": [
+        "seo-geo-orchestrator",
+        "geo-audit",
+        "geo-citability",
+        "geo-crawlers-llms",
+        "geo-platform-optimizer",
+        "geo-brand-authority",
+        "agentic-web-readiness",
+        "seo-technical-audit",
+        "schema-structured-data",
+        "site-architecture-clusters",
+        "programmatic-seo",
+        "seo-drift-monitor",
+        "seo-geo-content-writer",
+        "content-quality-eeat",
+        "humanizer-ai-cleanup",
+        "sxo-intent-optimizer",
+        "local-seo-gbp",
+        "ecommerce-intl-seo",
+        "backlinks-link-building",
+        "keyword-competitor-intel",
+        "social-audience-intel",
+        "seo-live-data-mcp"
+      ]
+    },
+    "geo-ai": {
+      "description": "GEO / AEO / AI Search visibility & Agentic Web readiness (ChatGPT, Perplexity, Gemini, Google AIO, WebMCP)",
+      "skills": [
+        "seo-geo-orchestrator",
+        "geo-audit",
+        "geo-citability",
+        "geo-crawlers-llms",
+        "geo-platform-optimizer",
+        "geo-brand-authority",
+        "agentic-web-readiness",
+        "schema-structured-data"
+      ]
+    },
+    "seo-core": {
+      "description": "Core Technical SEO, Schema, Architecture, Programmatic SEO, Drift Monitoring & Backlinks",
+      "skills": [
+        "seo-geo-orchestrator",
+        "seo-technical-audit",
+        "schema-structured-data",
+        "site-architecture-clusters",
+        "programmatic-seo",
+        "seo-drift-monitor",
+        "backlinks-link-building",
+        "keyword-competitor-intel"
+      ]
+    },
+    "content-humanizer": {
+      "description": "SEO + GEO content writing, CORE-EEAT quality auditing, AI-tell humanizer & SXO intent optimization",
+      "skills": [
+        "seo-geo-orchestrator",
+        "seo-geo-content-writer",
+        "content-quality-eeat",
+        "humanizer-ai-cleanup",
+        "sxo-intent-optimizer",
+        "geo-citability"
+      ]
+    },
+    "local-ecom": {
+      "description": "Local SEO, Google Business Profile, Service Area Pages, E-commerce & International Hreflang SEO",
+      "skills": [
+        "seo-geo-orchestrator",
+        "local-seo-gbp",
+        "ecommerce-intl-seo",
+        "schema-structured-data",
+        "seo-technical-audit"
+      ]
+    },
+    "research-intel": {
+      "description": "Keyword & competitor intelligence, social/VoC comment mining & live GSC/GA4/MCP analytics",
+      "skills": [
+        "seo-geo-orchestrator",
+        "keyword-competitor-intel",
+        "social-audience-intel",
+        "seo-live-data-mcp",
+        "geo-brand-authority"
+      ]
+    }
+  }
+}

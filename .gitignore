@@ -1,0 +1,15 @@
+# Dependencies & caches
+node_modules/
+upstream-cache/
+.DS_Store
+Thumbs.db
+*.log
+
+# Local env / credentials
+.env
+.env.local
+*.token.json
+
+# Generated test outputs
+tmp/
+.tmp-install-test/
